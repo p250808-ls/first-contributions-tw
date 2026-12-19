@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>第一次參與開源：Git 與 GitHub 中文教學</title>
+  <meta name="description" content="給初學者的 Git 與開源貢獻繁體中文教學，從 Fork 到 Pull Request，附小測驗與進度追蹤。">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌱</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // 在畫面出現前套用深色模式，避免閃爍
+    (function () {
+      var t = localStorage.getItem("fc-tw-theme");
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="開關選單">☰</button>
+    <a class="brand" href="#home"><span class="logo">🌱</span><span class="brand-text">第一次參與開源</span></a>
+    <div class="progress" title="學習進度">
+      <div class="bar"><div class="fill" id="progressFill"></div></div>
+      <span id="progressText"></span>
+    </div>
+    <div class="search">
+      <input type="search" id="searchInput" placeholder="搜尋課程，例如：衝突" aria-label="搜尋課程" autocomplete="off">
+      <div class="search-results" id="searchResults" hidden></div>
+    </div>
+    <button class="icon-btn" id="themeBtn" aria-label="切換深色模式">🌙</button>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar" id="sidebar" aria-label="課程目錄">
+      <div id="chapterNav"></div>
+      <div class="nav-group">工具</div>
+      <ul>
+        <li><a href="#cheatsheet" data-id="cheatsheet"><span class="num">📋</span>指令速查表</a></li>
+        <li><a href="#glossary" data-id="glossary"><span class="num">📖</span>名詞表</a></li>
+      </ul>
+      <button class="reset" id="resetBtn">清除我的進度</button>
+    </nav>
+    <div class="backdrop" id="backdrop"></div>
+    <main id="main" tabindex="-1"></main>
+  </div>
+
+  <script src="content/lessons.js"></script>
+  <script src="rules.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

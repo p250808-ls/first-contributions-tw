@@ -1,0 +1,6 @@
+{
+  "name": "first-contributions-tw",
+  "private": true,
+  "description": "第一次參與開源：Git 與 GitHub 繁體中文教學網站",
+  "scripts": { "test": "node --test tests/site.test.js" }
+}
